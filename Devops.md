@@ -1,0 +1,1 @@
+[Wrinting setup script](https://docs.python.org/3.4/distutils/setupscript.html)
